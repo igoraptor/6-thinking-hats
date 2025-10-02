@@ -1,0 +1,5 @@
+{
+  "name": "Six Thinking Hats",
+  "description": "An application to facilitate brainstorming sessions using the Six Thinking Hats methodology. It allows users to configure session hats and timers, run through the session with note-taking, and review a summary of all collected thoughts.",
+  "requestFramePermissions": []
+}
